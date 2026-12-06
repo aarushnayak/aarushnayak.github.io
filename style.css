@@ -102,3 +102,18 @@ body{overflow-x:hidden}
 @media(max-width:900px){.proof-strip{grid-template-columns:1.2fr repeat(3,1fr)}.proof-note{display:none}}
 @media(max-width:650px){.proof-strip{grid-template-columns:repeat(3,1fr);gap:14px;padding:18px;margin-top:0;margin-bottom:8px}.proof-intro{grid-column:1/-1;padding-bottom:12px;border-bottom:1px solid var(--line)}.proof-intro p br{display:none}.proof-stat{padding-left:10px}.proof-stat:first-of-type{border-left:0;padding-left:0}.proof-stat strong{font-size:23px}.proof-stat span{font-size:8px;line-height:1.5}.back-to-top{right:16px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){.proof-spark{animation:none}.back-to-top{transition:none}}
+
+
+/* ===== Keyboard accessibility ===== */
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+  border-radius: 5px;
+}
+
+.menu-toggle:focus-visible,
+.back-to-top:focus-visible {
+  outline-offset: 3px;
+}
