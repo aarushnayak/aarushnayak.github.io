@@ -36,3 +36,4 @@ Clone the repository and open `index.html` in your browser. No build step is req
 ---
 
 Designed and built by Aarush Nayak.
+.,.....,...........,,..,.
